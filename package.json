@@ -1,5 +1,5 @@
 {
-  "name": "@skpkit/mcp-server",
+  "name": "skpkit-mcp",
   "version": "1.0.0",
   "description": "Official Model Context Protocol (MCP) server for SKP Kit (skpkit.com) — inspect SketchUp (.skp/.skb) versions locally in 64 bytes, plan CAD/BIM/3D conversions, check OpenSKP engine health, and run cloud conversions.",
   "type": "module",
@@ -37,7 +37,7 @@
   "homepage": "https://skpkit.com/mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/double2dev/skpkit-mcp.git"
+    "url": "git+https://github.com/double2dev/skpkit-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/double2dev/skpkit-mcp/issues"

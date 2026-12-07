@@ -1,4 +1,4 @@
-# SKP Kit MCP Server (`@skpkit/mcp-server`)
+# SKP Kit MCP Server (`skpkit-mcp`)
 
 Official **Model Context Protocol (MCP)** server for **[SKP Kit (`skpkit.com`)](https://skpkit.com)** — the independent SketchUp (`.skp` / `.skb`) version downgrader, 64-byte header inspector, and 14-workflow CAD/BIM/3D converter powered by **OpenSKP 1.8.0**.
 
@@ -28,7 +28,7 @@ Add this to your MCP client configuration (`claude_desktop_config.json`, `.curso
   "mcpServers": {
     "skpkit": {
       "command": "npx",
-      "args": ["-y", "@skpkit/mcp-server"]
+      "args": ["-y", "skpkit-mcp"]
     }
   }
 }
